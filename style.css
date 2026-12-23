@@ -1,0 +1,103 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+  background: #02070d;
+  color: #00cfff;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.jarvis {
+  width: 100%;
+  min-height: 100vh;
+  padding: 35px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: radial-gradient(circle at center, #06263a, #02070d 65%);
+}
+
+h1 {
+  letter-spacing: 8px;
+  font-size: 35px;
+  text-shadow: 0 0 20px #00cfff;
+}
+
+p {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.reactor {
+  width: 230px;
+  height: 230px;
+  border: 3px solid #00cfff;
+  border-radius: 50%;
+  margin: 35px auto;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 35px #008cff;
+  animation: rotate 8s linear infinite;
+}
+
+.core {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #008cff;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 45px;
+  box-shadow: 0 0 35px #00cfff;
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+#chat {
+  width: min(90%, 500px);
+  min-height: 60px;
+  padding: 15px;
+  margin: 15px;
+  border: 1px solid #008cff;
+  background: #061521;
+  border-radius: 12px;
+  white-space: pre-wrap;
+}
+
+input {
+  width: min(75%, 450px);
+  padding: 15px;
+  background: #061521;
+  color: white;
+  border: 1px solid #00cfff;
+  border-radius: 10px;
+}
+
+button {
+  background: #003b60;
+  color: #00cfff;
+  border: 1px solid #00cfff;
+  padding: 15px 22px;
+  margin: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#status {
+  text-shadow: 0 0 12px #00cfff;
+}
